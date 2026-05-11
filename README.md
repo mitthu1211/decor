@@ -67,11 +67,20 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+The dev server listens on **port 3000** by default. Open [http://localhost:3000](http://localhost:3000) and the gallery at [http://localhost:3000/gallery](http://localhost:3000/gallery).
+
+**Windows quick start:** double-click `start-local.bat` in the project folder. It installs dependencies if needed, then runs `npm run dev`. Keep that window open while you use the site.
+
+### If the browser shows `ERR_CONNECTION_REFUSED`
+
+That means **no server is running** on that port (it is not a bug in the `/gallery` page). Start the dev server as above, or run `npm run dev` in a terminal and wait until you see **“Ready”**. If port 3000 is taken, Next will suggest another port in the terminal—use that URL instead.
+
+**Access from another device on your Wi‑Fi:** `npm run dev:lan` then open `http://YOUR_PC_IP:3000` on the other device.
 
 ## Available Scripts
 
-- `npm run dev` - Run development server
+- `npm run dev` - Run development server on port 3000
+- `npm run dev:lan` - Dev server on port 3000, bound to all interfaces (for phone/tablet on same network)
 - `npm run build` - Build for production
 - `npm run start` - Run production build
 - `npm run lint` - Run lint checks

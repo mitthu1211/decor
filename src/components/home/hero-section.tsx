@@ -4,14 +4,12 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-
-const heroImage =
-  "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80&sig=0";
+import { heroBackgroundImage } from "@/data/gallery";
 
 export function HeroSection() {
   return (
     <section className="relative min-h-screen overflow-hidden pt-28">
-      <Image fill src={heroImage} alt="Elegant event setup" className="object-cover" />
+      <Image fill src={heroBackgroundImage} alt="Elegant wedding and event decoration" className="object-cover" priority sizes="100vw" />
       <div className="absolute inset-0 bg-primary/70" />
       <motion.div
         initial={{ opacity: 0, y: 25 }}
