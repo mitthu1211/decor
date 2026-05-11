@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-ivory text-slate-800 antialiased;
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(212, 160, 23, 0.15), transparent 30%),
+    radial-gradient(circle at 80% 30%, rgba(194, 24, 91, 0.12), transparent 30%);
+}
+
+html.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.container-px {
+  @apply mx-auto max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.glass {
+  @apply border border-white/20 bg-white/70 backdrop-blur-md dark:border-white/10 dark:bg-slate-900/60;
+}

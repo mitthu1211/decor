@@ -1,0 +1,17 @@
+---
+description: Premium budget-friendly event website standards
+alwaysApply: true
+---
+
+# KS Event Website Rule
+
+- Use Next.js App Router with TypeScript and Tailwind utility classes.
+- Keep mobile-first responsive layouts; test `sm`, `md`, and `lg` breakpoints.
+- Maintain brand colors: `#0B1F5C`, `#D4A017`, `#C2185B`, and warm ivory backgrounds.
+- UI tone must feel premium, emotional, and celebration-focused while budget-friendly.
+- Prefer reusable section and card components over page-specific duplication.
+- Include subtle motion (Framer Motion), but keep transitions performant and accessible.
+- Preserve SEO metadata (`title`, `description`, canonical when relevant) on each route.
+- Keep core sections present: hero, about, services, gallery, packages, testimonials, process, contact.
+- Ensure contact details stay accurate: Kalyani Borse, `8482888104`.
+- Use semantic HTML, visible focus states, and descriptive alt text for accessibility.
