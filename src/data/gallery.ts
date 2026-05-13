@@ -48,7 +48,7 @@ export const galleryItems: GalleryItem[] = [
     id: 4,
     category: "Haldi",
     alt: "Bright yellow and orange festive florals",
-    src: unsplash("photo-1490750967868-88aa4486c946", 1000)
+    src: "/haldi.png"
   },
   {
     id: 5,
@@ -60,7 +60,7 @@ export const galleryItems: GalleryItem[] = [
     id: 6,
     category: "Mehendi",
     alt: "Colorful festive decor and celebration styling",
-    src: unsplash("photo-1520854221050-0f4632b4a42a", 1000)
+    src: "/mehendi.png"
   },
   {
     id: 7,
@@ -78,13 +78,13 @@ export const galleryItems: GalleryItem[] = [
     id: 9,
     category: "Birthday",
     alt: "Colourful birthday balloons and party setup",
-    src: unsplash("photo-1530103862676-de8c9debd1b2", 1000)
+    src: "/bday_collage.png"
   },
   {
     id: 10,
     category: "Birthday",
     alt: "Tiered celebration cake and dessert styling",
-    src: unsplash("photo-1578985545062-69928b1d9587", 1000)
+    src: "/bday_family.png"
   },
   {
     id: 11,
@@ -105,15 +105,14 @@ export const heroBackgroundImage = unsplash("photo-1519741497674-611481863552", 
 
 /** Service cards: one distinct image per offering */
 export const serviceCardImages: Record<string, string> = {
-  "Haldi Decoration": unsplash("photo-1490750967868-88aa4486c946", 900),
-  "Mehendi Setup": unsplash("photo-1519225421980-715cb0215aed", 900),
-  "Engagement Stage": unsplash("photo-1515934751635-c81c6bc9a2d8", 900),
-  "Wedding Mandap": unsplash("photo-1519741497674-611481863552", 900),
-  "Birthday Decoration": unsplash("photo-1530103862676-de8c9debd1b2", 900),
+  "Haldi Mehendi": "/haldi.png",
+  "Birthday Party": "/bday_collage.png",
+  "Wedding Celebration": unsplash("photo-1519741497674-611481863552", 900),
+  "Anniversary Night": unsplash("photo-1518895949258-8e363afffcc8", 900),
   "Naming Ceremony": unsplash("photo-1516979187457-637333a918e5", 900),
-  "Anniversary Decor": unsplash("photo-1518895949258-8e363afffcc8", 900),
-  "Corporate Event Setup": unsplash("photo-1540575467063-178a50c2df87", 900),
-  "Welcome Entrance Decor": unsplash("photo-1464366400600-3988dbcc76d1", 900)
+  "Welcome Celebrations": unsplash("photo-1464366400600-3988dbcc76d1", 900),
+  "Engagement Party": unsplash("photo-1515934751635-c81c6bc9a2d8", 900),
+  "Corporate Events": unsplash("photo-1540575467063-178a50c2df87", 900)
 };
 
 export function getServiceImage(title: string) {

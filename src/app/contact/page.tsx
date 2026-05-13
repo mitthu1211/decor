@@ -1,7 +1,7 @@
 import { TestimonialsProcessContact } from "@/components/sections";
 
 export const metadata = {
-  title: "Contact | KS Budget Friendly Event Management Decoration",
+  title: "Contact | KSS Creations",
   description: "Book consultation with Kalyani Borse for premium budget-friendly decor."
 };
 

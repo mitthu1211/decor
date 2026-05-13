@@ -1,7 +1,7 @@
 import { ServicesSection } from "@/components/sections";
 
 export const metadata = {
-  title: "Services | KS Budget Friendly Event Management Decoration",
+  title: "Services | KSS Creations",
   description: "Haldi, Mehendi, Engagement, Wedding, Birthday and more premium decoration services."
 };
 

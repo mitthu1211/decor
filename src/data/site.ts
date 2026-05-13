@@ -15,13 +15,12 @@ export const stats = [
 ];
 
 export const services = [
-  "Haldi Decoration",
-  "Mehendi Setup",
-  "Engagement Stage",
-  "Wedding Mandap",
-  "Birthday Decoration",
+  "Haldi Mehendi",
+  "Birthday Party",
+  "Wedding Celebration",
+  "Anniversary Night",
   "Naming Ceremony",
-  "Anniversary Decor",
-  "Corporate Event Setup",
-  "Welcome Entrance Decor"
+  "Welcome Celebrations",
+  "Engagement Party",
+  "Corporate Events"
 ];

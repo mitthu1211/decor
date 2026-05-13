@@ -1,7 +1,7 @@
 import { GallerySection } from "@/components/sections";
 
 export const metadata = {
-  title: "Gallery | KS Budget Friendly Event Management Decoration",
+  title: "Gallery | KSS Creations",
   description: "Explore luxurious and budget-friendly event decoration gallery."
 };
 

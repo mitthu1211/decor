@@ -4,9 +4,9 @@ import { stats } from "@/data/site";
 export function AboutSection() {
   return (
     <section className="container-px py-16">
-      <h2 className="text-3xl font-semibold text-primary">Affordable Premium Decorators</h2>
+      <h2 className="text-3xl font-semibold text-primary">Premium Event Decorators</h2>
       <p className="mt-4 max-w-3xl text-slate-700">
-        We deliver creative setups, a professional team, on-time delivery, customized themes and budget-friendly packages for memorable celebrations.
+        We deliver creative setups, a professional team, on-time delivery, customized themes and premium packages for memorable celebrations.
       </p>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map((s) => (

@@ -12,8 +12,7 @@ export function PackagesSection() {
           <Card key={name} className={`p-6 ${name === "Premium Package" ? "border-accent bg-primary text-white shadow-glow" : ""}`}>
             <h3 className="text-xl font-semibold">{name}</h3>
             <p className="mt-2 text-sm opacity-90">Decor, lighting, floral setup, stage + customization options included.</p>
-            <p className="mt-4 text-2xl font-bold">{name === "Basic Package" ? "₹24,999" : name === "Premium Package" ? "₹49,999" : "₹89,999"}</p>
-            <Button className={`mt-5 ${name === "Premium Package" ? "bg-accent text-primary" : ""}`}>Book Package</Button>
+            <Button className={`mt-5 w-full ${name === "Premium Package" ? "bg-accent text-primary" : ""}`}>Book Package</Button>
           </Card>
         ))}
       </div>

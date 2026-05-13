@@ -6,8 +6,8 @@ export default function Footer() {
     <footer className="mt-16 border-t border-primary/10 bg-primary text-white">
       <div className="container-px grid gap-8 py-12 md:grid-cols-3">
         <div>
-          <h3 className="text-lg font-semibold">KS Budget Friendly Event Management Decoration</h3>
-          <p className="mt-2 text-sm text-white/80">Premium experience at affordable pricing.</p>
+          <h3 className="text-lg font-semibold uppercase">KSS Creations</h3>
+          <p className="mt-2 text-sm text-white/80">Party & Events - imagination meets reality.</p>
         </div>
         <div>
           <h4 className="font-semibold">Quick Links</h4>
@@ -25,7 +25,7 @@ export default function Footer() {
         </div>
       </div>
       <p className="border-t border-white/10 py-4 text-center text-xs text-white/70">
-        © {new Date().getFullYear()} KS Budget Friendly Event Management Decoration. All rights reserved.
+        © {new Date().getFullYear()} KSS Creations. All rights reserved.
       </p>
     </footer>
   );

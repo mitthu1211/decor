@@ -16,11 +16,30 @@ export function HeroSection() {
         animate={{ opacity: 1, y: 0 }}
         className="container-px relative z-10 py-32 text-center text-white"
       >
-        <h1 className="text-4xl font-bold sm:text-6xl">Beautiful Setups. Memorable Moments. Unbeatable Prices.</h1>
-        <p className="mx-auto mt-5 max-w-2xl text-lg text-white/85">
-          We make every occasion special without stretching your budget.
-        </p>
-        <div className="mt-8 flex justify-center gap-4">
+        <div className="flex flex-col items-center justify-center">
+          {/* Logo Image */}
+          <Image src="/logo.png" alt="KSS Creations Logo" width={200} height={200} className="drop-shadow-2xl mb-8 rounded-full" priority />
+
+          <h1 className="text-5xl font-bold sm:text-7xl text-accent drop-shadow-md font-serif tracking-widest uppercase">KSS CREATIONS</h1>
+          
+          {/* Pearl Separator */}
+          <div className="flex items-center gap-1 my-4 opacity-80">
+            {[...Array(15)].map((_, i) => (
+              <div key={i} className={`rounded-full bg-gradient-to-br from-white to-accent/40 ${i === 7 ? 'w-3 h-3' : 'w-2 h-2'}`} />
+            ))}
+          </div>
+
+          <h2 className="text-2xl font-medium tracking-[0.2em] sm:text-4xl text-accent/90 uppercase font-serif">PARTY & EVENTS</h2>
+          
+          <p className="mx-auto mt-6 max-w-2xl text-2xl text-accent/90 font-serif drop-shadow-sm lowercase tracking-wide">
+            imagination meets reality
+          </p>
+          
+          <p className="mx-auto mt-12 max-w-2xl text-3xl text-accent italic font-serif drop-shadow-sm">
+            DM for order
+          </p>
+        </div>
+        <div className="mt-12 flex justify-center gap-4">
           <Link href="/contact">
             <Button variant="gold">Book Consultation</Button>
           </Link>

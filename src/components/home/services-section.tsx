@@ -22,8 +22,7 @@ export function ServicesSection() {
               />
             </div>
             <h3 className="text-lg font-semibold text-primary">{title}</h3>
-            <p className="mt-2 text-sm text-slate-600">Luxury-inspired decor with budget-friendly execution.</p>
-            <p className="mt-3 text-sm font-semibold text-rose">Starting ₹12,999</p>
+            <p className="mt-2 text-sm text-slate-600">Luxury-inspired decor with flawless execution.</p>
             <Button className="mt-4" variant="default">
               View Details
             </Button>

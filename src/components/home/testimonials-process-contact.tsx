@@ -8,7 +8,7 @@ import ContactForm from "@/components/home/contact-form";
 export function TestimonialsProcessContact() {
   const testimonials = [
     "Wedding was stunning and exactly as discussed.",
-    "Amazing budget package with premium finishing.",
+    "Amazing event package with premium finishing.",
     "Very professional team and perfect timing."
   ];
   const [index, setIndex] = useState(0);

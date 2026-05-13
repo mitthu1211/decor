@@ -6,8 +6,8 @@ import Footer from "@/components/layout/footer";
 import FloatingWhatsapp from "@/components/layout/floating-whatsapp";
 
 export const metadata: Metadata = {
-  title: "KS Budget Friendly Event Management Decoration",
-  description: "Premium event decoration at affordable pricing for weddings and celebrations.",
+  title: "KSS Creations | Party & Events",
+  description: "imagination meets reality - Premium party and event decoration.",
   keywords: [
     "event management",
     "wedding decoration",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
     "budget friendly decorators"
   ],
   openGraph: {
-    title: "KS Budget Friendly Event Management Decoration",
-    description: "Beautiful setups, memorable moments, unbeatable prices.",
+    title: "KSS Creations | Party & Events",
+    description: "imagination meets reality",
     type: "website"
   }
 };
@@ -26,16 +26,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "KS Budget Friendly Event Management Decoration",
+    name: "KSS Creations",
     telephone: "+91-8482888104",
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+91-8482888104",
       contactType: "customer service"
     },
-    areaServed: "India",
-    priceRange: "₹₹",
-    description: "Affordable premium event decoration for wedding and celebration events."
+    areaServed: "India"
   };
 
   return (

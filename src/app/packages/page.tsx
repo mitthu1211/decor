@@ -1,7 +1,7 @@
 import { PackagesSection } from "@/components/sections";
 
 export const metadata = {
-  title: "Packages | KS Budget Friendly Event Management Decoration",
+  title: "Packages | KSS Creations",
   description: "Choose from Basic, Premium and Royal decoration packages."
 };
 

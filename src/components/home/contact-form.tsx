@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { supabase } from "@/lib/supabase";
 
 type FormState = {
   name: string;
@@ -14,7 +15,7 @@ export default function ContactForm() {
   const [error, setError] = useState("");
   const [sent, setSent] = useState(false);
 
-  const onSubmit = (e: FormEvent) => {
+  const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const digits = form.phone.replace(/\D/g, "");
     if (!form.name.trim() || digits.length < 10 || form.details.trim().length < 10) {
@@ -23,7 +24,21 @@ export default function ContactForm() {
       return;
     }
     setError("");
-    setSent(true);
+    
+    // Save to Supabase
+    try {
+      const { error: dbError } = await supabase
+        .from("inquiries")
+        .insert([{ name: form.name, phone: form.phone, details: form.details }]);
+
+      if (dbError) throw dbError;
+      
+      setSent(true);
+      setForm({ name: "", phone: "", details: "" }); // reset form
+    } catch (err: any) {
+      console.error(err);
+      setError("Failed to send inquiry. Please try again or call us directly.");
+    }
   };
 
   return (
